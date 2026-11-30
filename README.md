@@ -7,8 +7,10 @@ Code, protocol and audit artifacts for the paper *"Dose-Matched Auditing of Freq
 We train YOLOv8 detectors with a frequency-amplitude (FMix) augmentation
 suite on NEU-DET and ask whether the *delivered* dose of each augmented
 training arm matches its *intended* dose. The central audit compares a
-visibility-gated arm against a box-blind dose-matched arm that replays
-the exact same per-image, per-band RMS dose plan. All gates, budgets and
+visibility-gated arm against a box-blind dose-matched arm whose per-attempt
+targets are drawn from the gated arm's conditional dose distribution
+(approximate distribution matching within the calibration tolerance; see
+`docs/REVISION_PROTOCOL_V1.md`). All gates, budgets and
 calibration are auditable from logged per-attempt doses.
 
 ## Layout

@@ -20,15 +20,15 @@ import numpy as np
 ARMS = [
     ("soft-visible", "soft, visibility-gated"),
     ("soft-matched", "soft, box-blind matched"),
-    ("soft-free", "soft, free budget"),
-    ("both", "hard swap low+high"),
+    ("soft-free", "soft, ungated (fixed w)"),
+    ("both", "hard swap rand. low/high"),
     ("low", "hard swap low"),
     ("high", "hard swap high"),
     ("fact-as-partial", "FACT partial square"),
     ("found-pfa", "FOUND-style PFA"),
     ("apr-p", "APR full-spectrum swap"),
     ("pasta", "PASTA-style port"),
-    ("spatial", "spatial mix"),
+    ("spatial", "spatial sharpening"),
 ]
 CORRUPTIONS = [
     ("brightness_s2", "bright"),
@@ -44,15 +44,15 @@ LABELS = {
     "none": "baseline",
     "soft-visible": "soft, visibility-gated",
     "soft-matched": "soft, box-blind matched",
-    "soft-free": "soft, free budget",
-    "both": "hard swap low+high",
+    "soft-free": "soft, ungated (fixed w)",
+    "both": "hard swap rand. low/high",
     "low": "hard swap low",
     "high": "hard swap high",
     "fact-as-partial": "FACT partial square",
     "found-pfa": "FOUND-style PFA",
     "apr-p": "APR full-spectrum swap",
     "pasta": "PASTA-style port",
-    "spatial": "spatial mix",
+    "spatial": "spatial sharpening",
 }
 
 

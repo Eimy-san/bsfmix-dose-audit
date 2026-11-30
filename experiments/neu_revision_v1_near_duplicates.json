@@ -1,0 +1,592 @@
+{
+  "schema_version": 1,
+  "stage": "/Users/jingzeli/Documents/ScienceGuru Edu/智能制造-2/data/neu_revision_v1",
+  "scope": {
+    "stage_image_dirs": [
+      "train/images",
+      "val/images"
+    ],
+    "comparison": "train_vs_val_only",
+    "test_read": false,
+    "labels_read": false,
+    "metadata_read": false
+  },
+  "images_scanned": {
+    "train": 1295,
+    "val": 143
+  },
+  "cross_split_pairs": 185185,
+  "method": {
+    "preprocess": "EXIF transpose, grayscale L, Lanczos resize to fixed squares",
+    "phash": "orthonormal 2D DCT; discard DC; bit set iff AC coefficient > AC median",
+    "hash_resize_side": 32,
+    "dct_low_band_side": 8,
+    "hash_bits": 63,
+    "dct_zero_epsilon": 1e-09,
+    "pixel_metric": "mean absolute difference / 255, no intensity normalization",
+    "pixel_resize_side": 96,
+    "thresholds_inclusive": true,
+    "sensitivity": "primary +/- 4 hash bits and +/- 0.02 nMAE, clamped to valid ranges"
+  },
+  "thresholds": {
+    "stricter": {
+      "max_hamming": 8,
+      "max_normalized_pixel_mae": 0.03,
+      "hash_candidates": 0,
+      "review_candidates": 0
+    },
+    "primary": {
+      "max_hamming": 12,
+      "max_normalized_pixel_mae": 0.05,
+      "hash_candidates": 2,
+      "review_candidates": 0
+    },
+    "relaxed": {
+      "max_hamming": 16,
+      "max_normalized_pixel_mae": 0.07,
+      "hash_candidates": 45,
+      "review_candidates": 2
+    }
+  },
+  "candidate_pairs": [
+    {
+      "train": "train/images/scratches_33.jpg",
+      "val": "val/images/scratches_44.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.025053615196078433,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": [
+        "relaxed"
+      ]
+    },
+    {
+      "train": "train/images/inclusion_17.jpg",
+      "val": "val/images/inclusion_2.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.03920377178649238,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": [
+        "relaxed"
+      ]
+    },
+    {
+      "train": "train/images/inclusion_72.jpg",
+      "val": "val/images/inclusion_7.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.07114481209150327,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/scratches_76.jpg",
+      "val": "val/images/scratches_4.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.07220818014705882,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/rolled-in_scale_90.jpg",
+      "val": "val/images/scratches_57.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.07953048406862745,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/inclusion_87.jpg",
+      "val": "val/images/scratches_85.jpg",
+      "hamming_distance": 14,
+      "normalized_pixel_mae": 0.08435670275054466,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/pitted_surface_127.jpg",
+      "val": "val/images/scratches_107.jpg",
+      "hamming_distance": 12,
+      "normalized_pixel_mae": 0.08889739923747277,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "primary",
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/pitted_surface_52.jpg",
+      "val": "val/images/pitted_surface_131.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.0988285505174292,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/scratches_27.jpg",
+      "val": "val/images/rolled-in_scale_67.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.10083912037037036,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/pitted_surface_104.jpg",
+      "val": "val/images/inclusion_121.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.10551811002178649,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/rolled-in_scale_178.jpg",
+      "val": "val/images/scratches_119.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.11368421500544662,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/scratches_97.jpg",
+      "val": "val/images/inclusion_2.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.11733983523965141,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/inclusion_72.jpg",
+      "val": "val/images/scratches_142.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.12228434776688453,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/crazing_43.jpg",
+      "val": "val/images/inclusion_207.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.13503923270697168,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/crazing_141.jpg",
+      "val": "val/images/crazing_58.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.1407071248638344,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/crazing_123.jpg",
+      "val": "val/images/inclusion_207.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.14660437091503267,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/inclusion_226.jpg",
+      "val": "val/images/crazing_82.jpg",
+      "hamming_distance": 14,
+      "normalized_pixel_mae": 0.15891076048474945,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/pitted_surface_122.jpg",
+      "val": "val/images/pitted_surface_174.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.16252425449346405,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/rolled-in_scale_145.jpg",
+      "val": "val/images/scratches_24.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.16758663534858387,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/rolled-in_scale_167.jpg",
+      "val": "val/images/pitted_surface_224.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.1844579758986928,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/patches_117.jpg",
+      "val": "val/images/scratches_24.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.18884506059368192,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/rolled-in_scale_78.jpg",
+      "val": "val/images/patches_146.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.20345903118191722,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/scratches_126.jpg",
+      "val": "val/images/patches_225.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.2045070806100218,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/patches_213.jpg",
+      "val": "val/images/scratches_99.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.2050002553104575,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/patches_176.jpg",
+      "val": "val/images/scratches_77.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.20626914828431372,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/scratches_113.jpg",
+      "val": "val/images/scratches_141.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.2072686887254902,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/pitted_surface_27.jpg",
+      "val": "val/images/patches_212.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.21516586669389978,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/scratches_90.jpg",
+      "val": "val/images/rolled-in_scale_231.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.2172023931100218,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/pitted_surface_198.jpg",
+      "val": "val/images/pitted_surface_117.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.22164224196623095,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/scratches_25.jpg",
+      "val": "val/images/crazing_58.jpg",
+      "hamming_distance": 14,
+      "normalized_pixel_mae": 0.223408990332244,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/crazing_186.jpg",
+      "val": "val/images/scratches_159.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.2401016135620915,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/pitted_surface_158.jpg",
+      "val": "val/images/pitted_surface_117.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.24098498774509805,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/patches_182.jpg",
+      "val": "val/images/patches_191.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.25485685593681917,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/crazing_113.jpg",
+      "val": "val/images/scratches_44.jpg",
+      "hamming_distance": 14,
+      "normalized_pixel_mae": 0.26728707107843136,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/patches_47.jpg",
+      "val": "val/images/rolled-in_scale_12.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.2816840277777778,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/scratches_68.jpg",
+      "val": "val/images/pitted_surface_73.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.28816465822440085,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/inclusion_93.jpg",
+      "val": "val/images/pitted_surface_113.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.30126463779956425,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/rolled-in_scale_63.jpg",
+      "val": "val/images/scratches_129.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.32882072099673204,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/patches_23.jpg",
+      "val": "val/images/rolled-in_scale_172.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.3318508306100218,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/crazing_148.jpg",
+      "val": "val/images/pitted_surface_23.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.33621238425925926,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/scratches_127.jpg",
+      "val": "val/images/pitted_surface_154.jpg",
+      "hamming_distance": 12,
+      "normalized_pixel_mae": 0.35068082788671023,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "primary",
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/patches_75.jpg",
+      "val": "val/images/scratches_74.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.36737132352941176,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/pitted_surface_173.jpg",
+      "val": "val/images/inclusion_2.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.3902688419117647,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/pitted_surface_185.jpg",
+      "val": "val/images/inclusion_175.jpg",
+      "hamming_distance": 14,
+      "normalized_pixel_mae": 0.42132140182461875,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    },
+    {
+      "train": "train/images/crazing_224.jpg",
+      "val": "val/images/patches_219.jpg",
+      "hamming_distance": 16,
+      "normalized_pixel_mae": 0.4435589426742919,
+      "same_image_sha256": false,
+      "passed_hash": [
+        "relaxed"
+      ],
+      "passed_both": []
+    }
+  ],
+  "candidate_pairs_scope": "all relaxed hash hits; passed_both marks review candidates",
+  "exact_sha256_cross_split_pairs": 0,
+  "manually_confirmed_near_duplicates": null,
+  "concentration": {
+    "primary": {
+      "shared_endpoint_components": [],
+      "pairs_by_filename_prefix_not_label": []
+    },
+    "relaxed": {
+      "shared_endpoint_components": [],
+      "pairs_by_filename_prefix_not_label": [
+        {
+          "train_prefix": "inclusion",
+          "val_prefix": "inclusion",
+          "pairs": 1
+        },
+        {
+          "train_prefix": "scratches",
+          "val_prefix": "scratches",
+          "pairs": 1
+        }
+      ]
+    }
+  },
+  "interpretation": {
+    "threshold_limits": [
+      "The cutoffs are heuristic; the sensitivity probes do not estimate recall or precision.",
+      "No pixel comparison for pairs outside the relaxed hash gate; zero hits is not evidence of an independent split.",
+      "Resize and grayscale can erase small or color details; repetitive steel textures can collide.",
+      "Crop, shift, rotation or intensity changes may hide true matches; no registration is performed."
+    ],
+    "review_strategy": [
+      "Review shared-endpoint components and dominant filename families first, not as transitive duplicate groups.",
+      "For each candidate, compare original pixels and defect landmarks side by side and by manual alignment; check source strip, frame or crop provenance when available.",
+      "Compare class and bounding boxes after alignment and record equivalent, conflicting or unresolved annotations; require corroboration before confirming shared content.",
+      "Keep unresolved cases as candidates. Do not auto-filter, re-split, or use test data to select thresholds or make training decisions."
+    ]
+  }
+}

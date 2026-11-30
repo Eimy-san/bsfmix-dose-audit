@@ -1,0 +1,1631 @@
+{
+  "schema_version": 1,
+  "protocol": "neu_source_evaluation",
+  "split": "val",
+  "root": "/root/bsfmix/experiments/revision_v1_short_eval",
+  "reference": "soft-matched",
+  "training_seeds": [
+    0,
+    13
+  ],
+  "full_grid_included": false,
+  "reported_conditions": [
+    {
+      "id": "clean",
+      "shift": "clean",
+      "severity": 0
+    },
+    {
+      "id": "brightness_s2",
+      "shift": "brightness",
+      "severity": 2
+    },
+    {
+      "id": "gamma_s2",
+      "shift": "gamma",
+      "severity": 2
+    },
+    {
+      "id": "contrast_s2",
+      "shift": "contrast",
+      "severity": 2
+    },
+    {
+      "id": "lowfreq_warp_s2",
+      "shift": "lowfreq_warp",
+      "severity": 2
+    },
+    {
+      "id": "blur_s2",
+      "shift": "blur",
+      "severity": 2
+    },
+    {
+      "id": "noise_s2",
+      "shift": "noise",
+      "severity": 2
+    },
+    {
+      "id": "jpeg_s2",
+      "shift": "jpeg",
+      "severity": 2
+    },
+    {
+      "id": "defocus_s2",
+      "shift": "defocus",
+      "severity": 2
+    }
+  ],
+  "shared_provenance": {
+    "split_inventory_sha256": "22d52b93823ee24a0594e29db65fe3ebda11a70af9e66d658389cd5158e5224b",
+    "ordered_stream": {
+      "selection": "sorted filenames, NumPy default_rng permutation, then limit (0 = all)",
+      "seed": 0,
+      "limit": 0,
+      "n_images": 143,
+      "images": [
+        "val/images/patches_159.jpg",
+        "val/images/pitted_surface_201.jpg",
+        "val/images/inclusion_24.jpg",
+        "val/images/patches_1.jpg",
+        "val/images/patches_49.jpg",
+        "val/images/pitted_surface_68.jpg",
+        "val/images/crazing_25.jpg",
+        "val/images/inclusion_40.jpg",
+        "val/images/rolled-in_scale_172.jpg",
+        "val/images/scratches_24.jpg",
+        "val/images/crazing_164.jpg",
+        "val/images/rolled-in_scale_154.jpg",
+        "val/images/scratches_77.jpg",
+        "val/images/pitted_surface_45.jpg",
+        "val/images/inclusion_67.jpg",
+        "val/images/scratches_85.jpg",
+        "val/images/rolled-in_scale_176.jpg",
+        "val/images/rolled-in_scale_146.jpg",
+        "val/images/pitted_surface_87.jpg",
+        "val/images/crazing_215.jpg",
+        "val/images/scratches_106.jpg",
+        "val/images/rolled-in_scale_234.jpg",
+        "val/images/pitted_surface_176.jpg",
+        "val/images/patches_200.jpg",
+        "val/images/pitted_surface_123.jpg",
+        "val/images/scratches_4.jpg",
+        "val/images/pitted_surface_131.jpg",
+        "val/images/scratches_133.jpg",
+        "val/images/crazing_120.jpg",
+        "val/images/scratches_34.jpg",
+        "val/images/rolled-in_scale_165.jpg",
+        "val/images/patches_12.jpg",
+        "val/images/rolled-in_scale_236.jpg",
+        "val/images/crazing_209.jpg",
+        "val/images/pitted_surface_117.jpg",
+        "val/images/pitted_surface_211.jpg",
+        "val/images/scratches_117.jpg",
+        "val/images/crazing_88.jpg",
+        "val/images/rolled-in_scale_223.jpg",
+        "val/images/scratches_119.jpg",
+        "val/images/inclusion_238.jpg",
+        "val/images/crazing_74.jpg",
+        "val/images/patches_191.jpg",
+        "val/images/inclusion_221.jpg",
+        "val/images/crazing_196.jpg",
+        "val/images/inclusion_157.jpg",
+        "val/images/rolled-in_scale_67.jpg",
+        "val/images/inclusion_121.jpg",
+        "val/images/inclusion_7.jpg",
+        "val/images/pitted_surface_113.jpg",
+        "val/images/crazing_188.jpg",
+        "val/images/rolled-in_scale_225.jpg",
+        "val/images/rolled-in_scale_9.jpg",
+        "val/images/crazing_192.jpg",
+        "val/images/pitted_surface_83.jpg",
+        "val/images/pitted_surface_23.jpg",
+        "val/images/crazing_82.jpg",
+        "val/images/crazing_63.jpg",
+        "val/images/scratches_129.jpg",
+        "val/images/pitted_surface_174.jpg",
+        "val/images/rolled-in_scale_94.jpg",
+        "val/images/pitted_surface_172.jpg",
+        "val/images/inclusion_79.jpg",
+        "val/images/crazing_130.jpg",
+        "val/images/crazing_159.jpg",
+        "val/images/patches_209.jpg",
+        "val/images/patches_77.jpg",
+        "val/images/crazing_57.jpg",
+        "val/images/scratches_72.jpg",
+        "val/images/crazing_149.jpg",
+        "val/images/scratches_19.jpg",
+        "val/images/rolled-in_scale_166.jpg",
+        "val/images/crazing_233.jpg",
+        "val/images/pitted_surface_73.jpg",
+        "val/images/inclusion_175.jpg",
+        "val/images/patches_69.jpg",
+        "val/images/inclusion_228.jpg",
+        "val/images/scratches_57.jpg",
+        "val/images/scratches_208.jpg",
+        "val/images/inclusion_170.jpg",
+        "val/images/crazing_58.jpg",
+        "val/images/crazing_169.jpg",
+        "val/images/patches_73.jpg",
+        "val/images/patches_63.jpg",
+        "val/images/pitted_surface_216.jpg",
+        "val/images/inclusion_115.jpg",
+        "val/images/rolled-in_scale_200.jpg",
+        "val/images/patches_219.jpg",
+        "val/images/crazing_78.jpg",
+        "val/images/rolled-in_scale_226.jpg",
+        "val/images/rolled-in_scale_231.jpg",
+        "val/images/pitted_surface_98.jpg",
+        "val/images/inclusion_92.jpg",
+        "val/images/crazing_108.jpg",
+        "val/images/patches_24.jpg",
+        "val/images/patches_93.jpg",
+        "val/images/patches_37.jpg",
+        "val/images/inclusion_9.jpg",
+        "val/images/pitted_surface_224.jpg",
+        "val/images/scratches_141.jpg",
+        "val/images/inclusion_132.jpg",
+        "val/images/patches_146.jpg",
+        "val/images/rolled-in_scale_169.jpg",
+        "val/images/patches_112.jpg",
+        "val/images/rolled-in_scale_97.jpg",
+        "val/images/scratches_74.jpg",
+        "val/images/inclusion_50.jpg",
+        "val/images/inclusion_45.jpg",
+        "val/images/rolled-in_scale_127.jpg",
+        "val/images/scratches_159.jpg",
+        "val/images/patches_27.jpg",
+        "val/images/crazing_210.jpg",
+        "val/images/pitted_surface_155.jpg",
+        "val/images/scratches_39.jpg",
+        "val/images/inclusion_2.jpg",
+        "val/images/patches_212.jpg",
+        "val/images/pitted_surface_50.jpg",
+        "val/images/inclusion_90.jpg",
+        "val/images/patches_225.jpg",
+        "val/images/crazing_216.jpg",
+        "val/images/pitted_surface_12.jpg",
+        "val/images/inclusion_3.jpg",
+        "val/images/scratches_223.jpg",
+        "val/images/scratches_44.jpg",
+        "val/images/rolled-in_scale_70.jpg",
+        "val/images/inclusion_180.jpg",
+        "val/images/patches_46.jpg",
+        "val/images/rolled-in_scale_238.jpg",
+        "val/images/rolled-in_scale_188.jpg",
+        "val/images/pitted_surface_15.jpg",
+        "val/images/pitted_surface_142.jpg",
+        "val/images/crazing_181.jpg",
+        "val/images/scratches_99.jpg",
+        "val/images/patches_82.jpg",
+        "val/images/rolled-in_scale_45.jpg",
+        "val/images/scratches_142.jpg",
+        "val/images/scratches_114.jpg",
+        "val/images/pitted_surface_154.jpg",
+        "val/images/scratches_107.jpg",
+        "val/images/patches_226.jpg",
+        "val/images/inclusion_171.jpg",
+        "val/images/inclusion_207.jpg",
+        "val/images/rolled-in_scale_12.jpg"
+      ],
+      "sha256": "9b4e77de9d9c8ff30038ff8ec6a59a023ed9858128049ccfba08081f3b8c1e24",
+      "hash_scheme": "SHA256 of ordered split_inventory sample records (JSON sorted keys, compact, ASCII)"
+    },
+    "gt_sha256": "71d6b7cd228630655353acabd51829db7ca47142c30496558f6f527ec2a57e9d",
+    "condition_input_sha256": {
+      "clean": "63ec423f29393e4c4de66ed68c11cad4d76999c72be68621ba816f50143b52f3",
+      "brightness_s2": "c598936b012dc4b253f13b9aa04b43bc223b1e595efb8aa3668cf77fd0b55161",
+      "gamma_s2": "1e6cd0131e7d56308ef7dc989df6aa5592c8ca93d68dd8c39d478ab97ffb3e44",
+      "contrast_s2": "d37a8c6f88391eec513b2752764ec5b9ddac106aff4230ef81e5ea9e8d717c74",
+      "lowfreq_warp_s2": "fce0bdb9465f133c241d36dbc352ccd126bd2c49cec7cba84194f47516333a6a",
+      "blur_s2": "7e0dd2f0da5573cbfd430a95323f67a55e408c08dbfac610b15e3af5d5925b6a",
+      "noise_s2": "9ecd9afc8adf22475d17ae4ddda1f86448181ca926c73b1b89562dc57886205c",
+      "jpeg_s2": "e9f02209820e5ec2cedf1274d0973c8aebfbdba01a0fd9cdacde7df949c82b9d",
+      "defocus_s2": "3e501afdb27288141495c9600a9acb1d9be2e597894809c5a6a626a82adedef6"
+    },
+    "corruption_seed": "md5(UTF-8 image stem) as big-endian int % 2**31 + severity * 7919",
+    "detector": {
+      "image_size": 640,
+      "confidence_threshold_exclusive": 0.001,
+      "nms_iou_threshold": 0.7,
+      "max_detections": 300,
+      "nms_coordinates": "letterbox, before unletterbox/clipping",
+      "nms_mode": "class_aware",
+      "decode": "OpenCV IMREAD_GRAYSCALE, then gray replicated to RGB"
+    },
+    "evaluation": {
+      "metric": "pycocotools COCOeval bbox",
+      "max_detections": [
+        1,
+        10,
+        100
+      ],
+      "gt_scope": "exact evaluation stream",
+      "gt_file": "gt.json",
+      "gt_id_order": "sorted filenames, independent of stream order",
+      "categories": [
+        "crazing",
+        "inclusion",
+        "patches",
+        "pitted_surface",
+        "rolled-in_scale",
+        "scratches"
+      ],
+      "AP50:95": "AP alias (COCO bbox stats[0], IoU 0.50:0.05:0.95, all areas, maxDets=100; -1 if undefined)",
+      "empty_predictions": "COCOeval on an empty result index; AP is 0 with eligible GT, -1 when undefined",
+      "runtime_s": "frame loop only; excludes decoding, shift generation, model loading and COCO evaluation"
+    },
+    "evaluator_code": {
+      "eval_tta.py": {
+        "size_bytes": 20916,
+        "sha256": "83032f40058d7a4753c8862ec1af651d4af3dee732515a745724471b9ba2b3ac"
+      },
+      "detector_io.py": {
+        "size_bytes": 12089,
+        "sha256": "7ebab281e549ed340b16b22109f3067163b62710af1d931ccc29a0e77e7112bf"
+      },
+      "prepare_revision_data.py": {
+        "size_bytes": 29757,
+        "sha256": "b5f28817df06844357c6e22d40f893b65ff64a0f5c22e4995e7433e22507c342"
+      },
+      "shift_suite.py": {
+        "size_bytes": 3099,
+        "sha256": "a7eec3dc7e0d8c2b506ff004329d92ff2fac78a93eb9808a6cacef9dbae395cc"
+      }
+    }
+  },
+  "arms": {
+    "none": {
+      "per_seed": [
+        {
+          "arm": "none",
+          "training_seed": 0,
+          "run_id": "none-s0",
+          "weights": {
+            "path": "/root/bsfmix/runs/revision_v1_short/none-s0/weights/best.pt",
+            "size_bytes": 6506218,
+            "sha256": "f95010e7b8ce75dcf33fe26daacf04a57ff6d9f799836cb2116b8c7a12413948"
+          },
+          "arm_seed_declared_by": "weight_map",
+          "manifest_sha256": "c6966c106c38e54f941e9b7becf228b36e95897a10706d98c9bfb41d7b608ea4",
+          "software": {
+            "python": "3.12.13",
+            "opencv": "5.1.0",
+            "numpy": "2.4.4",
+            "torch": "2.12.1+cu130",
+            "torchvision": "0.27.1+cu130",
+            "ultralytics": "8.4.215",
+            "pycocotools": "2.0.11",
+            "pillow": "12.2.0"
+          },
+          "device": "cuda:0",
+          "metrics": {
+            "AP50": {
+              "conditions": {
+                "clean": 0.7344937014938244,
+                "brightness_s2": 0.4497538404914655,
+                "gamma_s2": 0.6483143207855918,
+                "contrast_s2": 0.6663790563317742,
+                "lowfreq_warp_s2": 0.5442834167132138,
+                "blur_s2": 0.3912081131089796,
+                "noise_s2": 0.4539591719235577,
+                "jpeg_s2": 0.647867872122854,
+                "defocus_s2": 0.38680163778538645
+              },
+              "severity2_mean": 0.5235709286578529,
+              "severity2_worst": {
+                "value": 0.38680163778538645,
+                "conditions": [
+                  "defocus_s2"
+                ]
+              }
+            },
+            "AP50:95": {
+              "conditions": {
+                "clean": 0.4109642647727323,
+                "brightness_s2": 0.20612616360050764,
+                "gamma_s2": 0.3405521079788612,
+                "contrast_s2": 0.3506723178000322,
+                "lowfreq_warp_s2": 0.29682602510624095,
+                "blur_s2": 0.21200494407599257,
+                "noise_s2": 0.23988273768887883,
+                "jpeg_s2": 0.35357281085123987,
+                "defocus_s2": 0.20847879297032157
+              },
+              "severity2_mean": 0.27601448750900937,
+              "severity2_worst": {
+                "value": 0.20612616360050764,
+                "conditions": [
+                  "brightness_s2"
+                ]
+              }
+            }
+          },
+          "paired_delta_vs_reference": {
+            "AP50": {
+              "conditions": {
+                "clean": -0.0374711822229542,
+                "brightness_s2": -0.05051973522065212,
+                "gamma_s2": -0.0596097571758929,
+                "contrast_s2": -0.025913433121633744,
+                "lowfreq_warp_s2": -0.06940483532794628,
+                "blur_s2": -0.07367884341465175,
+                "noise_s2": 0.013596875989222379,
+                "jpeg_s2": -0.03872444090589,
+                "defocus_s2": -0.06323732324385234
+              },
+              "severity2_mean": -0.045936436552662,
+              "severity2_worst_value": -0.05356065814894889
+            },
+            "AP50:95": {
+              "conditions": {
+                "clean": -0.015925976368198036,
+                "brightness_s2": -0.04584248537725802,
+                "gamma_s2": -0.034666804544692675,
+                "contrast_s2": -0.026980329467117148,
+                "lowfreq_warp_s2": -0.03571466854538691,
+                "blur_s2": -0.0174880676283288,
+                "noise_s2": -0.0010952612741841339,
+                "jpeg_s2": -0.015378045869204438,
+                "defocus_s2": -0.015373007122705062
+              },
+              "severity2_mean": -0.02406733372860964,
+              "severity2_worst_value": -0.017725636492518987
+            }
+          }
+        },
+        {
+          "arm": "none",
+          "training_seed": 13,
+          "run_id": "none-s13",
+          "weights": {
+            "path": "/root/bsfmix/runs/revision_v1_short/none-s13/weights/best.pt",
+            "size_bytes": 6506218,
+            "sha256": "5aa954621f37f0da94731d8ad6614693a98151c721bfde717e51a9b33e9d2502"
+          },
+          "arm_seed_declared_by": "weight_map",
+          "manifest_sha256": "a18247f110ac50e6f6e10609091c8cd9486e46796d3b16a36206a2bcd7509eab",
+          "software": {
+            "python": "3.12.13",
+            "opencv": "5.1.0",
+            "numpy": "2.4.4",
+            "torch": "2.12.1+cu130",
+            "torchvision": "0.27.1+cu130",
+            "ultralytics": "8.4.215",
+            "pycocotools": "2.0.11",
+            "pillow": "12.2.0"
+          },
+          "device": "cuda:0",
+          "metrics": {
+            "AP50": {
+              "conditions": {
+                "clean": 0.7903188860853023,
+                "brightness_s2": 0.5049345212836097,
+                "gamma_s2": 0.7230980921126099,
+                "contrast_s2": 0.6825398626987914,
+                "lowfreq_warp_s2": 0.6275667913957536,
+                "blur_s2": 0.4729089992582266,
+                "noise_s2": 0.43927701572757766,
+                "jpeg_s2": 0.6646837239729846,
+                "defocus_s2": 0.4714960178106832
+              },
+              "severity2_mean": 0.5733131280325295,
+              "severity2_worst": {
+                "value": 0.43927701572757766,
+                "conditions": [
+                  "noise_s2"
+                ]
+              }
+            },
+            "AP50:95": {
+              "conditions": {
+                "clean": 0.42327463948671595,
+                "brightness_s2": 0.23394375716625396,
+                "gamma_s2": 0.3762457827287157,
+                "contrast_s2": 0.35736302346521837,
+                "lowfreq_warp_s2": 0.3257891200659574,
+                "blur_s2": 0.23902611345570102,
+                "noise_s2": 0.23035761377171843,
+                "jpeg_s2": 0.3620949770847187,
+                "defocus_s2": 0.23613276428733226
+              },
+              "severity2_mean": 0.295119144003202,
+              "severity2_worst": {
+                "value": 0.23035761377171843,
+                "conditions": [
+                  "noise_s2"
+                ]
+              }
+            }
+          },
+          "paired_delta_vs_reference": {
+            "AP50": {
+              "conditions": {
+                "clean": 0.07050316211601393,
+                "brightness_s2": 0.0682828619582877,
+                "gamma_s2": 0.05838398250390786,
+                "contrast_s2": 0.008434443616606502,
+                "lowfreq_warp_s2": 0.05627707723515363,
+                "blur_s2": 0.03250925152266515,
+                "noise_s2": 0.005463499542108341,
+                "jpeg_s2": 0.015439493864212284,
+                "defocus_s2": 0.031816642917438465
+              },
+              "severity2_mean": 0.034575906645047505,
+              "severity2_worst_value": 0.005463499542108341
+            },
+            "AP50:95": {
+              "conditions": {
+                "clean": 0.03791068254182722,
+                "brightness_s2": 0.020753091362818582,
+                "gamma_s2": 0.029290387254541694,
+                "contrast_s2": 0.003136406630191768,
+                "lowfreq_warp_s2": 0.02454969968715537,
+                "blur_s2": 0.03634330351384679,
+                "noise_s2": -0.0008397564652450895,
+                "jpeg_s2": 0.033715268331411086,
+                "defocus_s2": 0.035207896439078346
+              },
+              "severity2_mean": 0.022769537094224856,
+              "severity2_worst_value": 0.02943274592346451
+            }
+          }
+        }
+      ],
+      "aggregate": {
+        "AP50": {
+          "conditions": {
+            "clean": {
+              "n": 2,
+              "mean": 0.7624062937895634,
+              "sample_sd": 0.03947436658562478
+            },
+            "brightness_s2": {
+              "n": 2,
+              "mean": 0.4773441808875376,
+              "sample_sd": 0.03901863357861545
+            },
+            "gamma_s2": {
+              "n": 2,
+              "mean": 0.6857062064491009,
+              "sample_sd": 0.052880111828038576
+            },
+            "contrast_s2": {
+              "n": 2,
+              "mean": 0.6744594595152829,
+              "sample_sd": 0.01142741577156061
+            },
+            "lowfreq_warp_s2": {
+              "n": 2,
+              "mean": 0.5859251040544837,
+              "sample_sd": 0.0588902389981239
+            },
+            "blur_s2": {
+              "n": 2,
+              "mean": 0.4320585561836031,
+              "sample_sd": 0.057771250625082614
+            },
+            "noise_s2": {
+              "n": 2,
+              "mean": 0.4466180938255677,
+              "sample_sd": 0.01038185220861759
+            },
+            "jpeg_s2": {
+              "n": 2,
+              "mean": 0.6562757980479192,
+              "sample_sd": 0.011890602874655678
+            },
+            "defocus_s2": {
+              "n": 2,
+              "mean": 0.4291488277980348,
+              "sample_sd": 0.059887970444277794
+            }
+          },
+          "severity2_mean": {
+            "n": 2,
+            "mean": 0.5484420283451912,
+            "sample_sd": 0.035173046488967075
+          },
+          "severity2_worst_per_seed": {
+            "n": 2,
+            "mean": 0.41303932675648203,
+            "sample_sd": 0.03710569558825038
+          },
+          "severity2_worst_single_corruption_by_mean": {
+            "value": 0.4291488277980348,
+            "conditions": [
+              "defocus_s2"
+            ]
+          },
+          "paired_delta_vs_reference": {
+            "conditions": {
+              "clean": {
+                "n": 2,
+                "mean": 0.016515989946529863,
+                "sample_sd": 0.07634939107625567
+              },
+              "brightness_s2": {
+                "n": 2,
+                "mean": 0.00888156336881779,
+                "sample_sd": 0.08400612208780214
+              },
+              "gamma_s2": {
+                "n": 2,
+                "mean": -0.000612887335992518,
+                "sample_sd": 0.08343417346514732
+              },
+              "contrast_s2": {
+                "n": 2,
+                "mean": -0.008739494752513621,
+                "sample_sd": 0.024287616560969352
+              },
+              "lowfreq_warp_s2": {
+                "n": 2,
+                "mean": -0.006563879046396326,
+                "sample_sd": 0.08887053264586268
+              },
+              "blur_s2": {
+                "n": 2,
+                "mean": -0.0205847959459933,
+                "sample_sd": 0.07508632201145768
+              },
+              "noise_s2": {
+                "n": 2,
+                "mean": 0.00953018776566536,
+                "sample_sd": 0.0057511656396972855
+              },
+              "jpeg_s2": {
+                "n": 2,
+                "mean": -0.011642473520838859,
+                "sample_sd": 0.03829968557168515
+              },
+              "defocus_s2": {
+                "n": 2,
+                "mean": -0.015710340163206937,
+                "sample_sd": 0.06721330405132535
+              }
+            },
+            "severity2_mean": {
+              "n": 2,
+              "mean": -0.005680264953807246,
+              "sample_sd": 0.05693082384431899
+            },
+            "severity2_worst_value": {
+              "n": 2,
+              "mean": -0.024048579303420275,
+              "sample_sd": 0.04173638215717068
+            }
+          }
+        },
+        "AP50:95": {
+          "conditions": {
+            "clean": {
+              "n": 2,
+              "mean": 0.4171194521297241,
+              "sample_sd": 0.008704749439205253
+            },
+            "brightness_s2": {
+              "n": 2,
+              "mean": 0.2200349603833808,
+              "sample_sd": 0.01967000904663049
+            },
+            "gamma_s2": {
+              "n": 2,
+              "mean": 0.35839894535378847,
+              "sample_sd": 0.025239239461089177
+            },
+            "contrast_s2": {
+              "n": 2,
+              "mean": 0.3540176706326253,
+              "sample_sd": 0.004731043346776375
+            },
+            "lowfreq_warp_s2": {
+              "n": 2,
+              "mean": 0.3113075725860992,
+              "sample_sd": 0.02048000085016541
+            },
+            "blur_s2": {
+              "n": 2,
+              "mean": 0.2255155287658468,
+              "sample_sd": 0.019106852103982136
+            },
+            "noise_s2": {
+              "n": 2,
+              "mean": 0.23512017573029864,
+              "sample_sd": 0.006735279713466289
+            },
+            "jpeg_s2": {
+              "n": 2,
+              "mean": 0.35783389396797927,
+              "sample_sd": 0.0060260815340919096
+            },
+            "defocus_s2": {
+              "n": 2,
+              "mean": 0.22230577862882692,
+              "sample_sd": 0.019554310644996544
+            }
+          },
+          "severity2_mean": {
+            "n": 2,
+            "mean": 0.28556681575610565,
+            "sample_sd": 0.013509032159283221
+          },
+          "severity2_worst_per_seed": {
+            "n": 2,
+            "mean": 0.21824188868611305,
+            "sample_sd": 0.017134222734047074
+          },
+          "severity2_worst_single_corruption_by_mean": {
+            "value": 0.2200349603833808,
+            "conditions": [
+              "brightness_s2"
+            ]
+          },
+          "paired_delta_vs_reference": {
+            "conditions": {
+              "clean": {
+                "n": 2,
+                "mean": 0.010992353086814594,
+                "sample_sd": 0.03806826659170603
+              },
+              "brightness_s2": {
+                "n": 2,
+                "mean": -0.012544697007219718,
+                "sample_sd": 0.04709018390993728
+              },
+              "gamma_s2": {
+                "n": 2,
+                "mean": -0.0026882086450754905,
+                "sample_sd": 0.04522456402688727
+              },
+              "contrast_s2": {
+                "n": 2,
+                "mean": -0.01192196141846269,
+                "sample_sd": 0.021295748321612813
+              },
+              "lowfreq_warp_s2": {
+                "n": 2,
+                "mean": -0.005582484429115769,
+                "sample_sd": 0.0426133434411538
+              },
+              "blur_s2": {
+                "n": 2,
+                "mean": 0.009427617942758995,
+                "sample_sd": 0.038064527575202185
+              },
+              "noise_s2": {
+                "n": 2,
+                "mean": -0.0009675088697146117,
+                "sample_sd": 0.00018066918302657147
+              },
+              "jpeg_s2": {
+                "n": 2,
+                "mean": 0.009168611231103324,
+                "sample_sd": 0.03471421538217707
+              },
+              "defocus_s2": {
+                "n": 2,
+                "mean": 0.009917444658186642,
+                "sample_sd": 0.035766099907079844
+              }
+            },
+            "severity2_mean": {
+              "n": 2,
+              "mean": -0.0006488983171923923,
+              "sample_sd": 0.033118668968384626
+            },
+            "severity2_worst_value": {
+              "n": 2,
+              "mean": 0.005853554715472761,
+              "sample_sd": 0.033346011996130374
+            }
+          }
+        }
+      }
+    },
+    "soft-visible": {
+      "per_seed": [
+        {
+          "arm": "soft-visible",
+          "training_seed": 0,
+          "run_id": "soft-visible-s0",
+          "weights": {
+            "path": "/root/bsfmix/runs/revision_v1_short/vis-s0/weights/best.pt",
+            "size_bytes": 6506218,
+            "sha256": "cd163ccbfa00e351b36434c11458825359738e4c86575170ad7507cc4ec7d0b4"
+          },
+          "arm_seed_declared_by": "weight_map",
+          "manifest_sha256": "fb4b3b64af7744eb41660dffd6f63b26afcef92c3a67901b2b49de72672706bd",
+          "software": {
+            "python": "3.12.13",
+            "opencv": "5.1.0",
+            "numpy": "2.4.4",
+            "torch": "2.12.1+cu130",
+            "torchvision": "0.27.1+cu130",
+            "ultralytics": "8.4.215",
+            "pycocotools": "2.0.11",
+            "pillow": "12.2.0"
+          },
+          "device": "cuda:0",
+          "metrics": {
+            "AP50": {
+              "conditions": {
+                "clean": 0.7483886582215158,
+                "brightness_s2": 0.4671868021618849,
+                "gamma_s2": 0.6984201947880461,
+                "contrast_s2": 0.6832322802055859,
+                "lowfreq_warp_s2": 0.626085652664514,
+                "blur_s2": 0.488671081768359,
+                "noise_s2": 0.4438026210528139,
+                "jpeg_s2": 0.6673829866614125,
+                "defocus_s2": 0.48069934609497733
+              },
+              "severity2_mean": 0.5694351206746991,
+              "severity2_worst": {
+                "value": 0.4438026210528139,
+                "conditions": [
+                  "noise_s2"
+                ]
+              }
+            },
+            "AP50:95": {
+              "conditions": {
+                "clean": 0.41544248731308786,
+                "brightness_s2": 0.22808010394642977,
+                "gamma_s2": 0.368631449571264,
+                "contrast_s2": 0.3693811111655421,
+                "lowfreq_warp_s2": 0.3366745811035982,
+                "blur_s2": 0.2577532499726301,
+                "noise_s2": 0.2551722044927642,
+                "jpeg_s2": 0.3680354142898669,
+                "defocus_s2": 0.25284345088551374
+              },
+              "severity2_mean": 0.3045714456784511,
+              "severity2_worst": {
+                "value": 0.22808010394642977,
+                "conditions": [
+                  "brightness_s2"
+                ]
+              }
+            }
+          },
+          "paired_delta_vs_reference": {
+            "AP50": {
+              "conditions": {
+                "clean": -0.023576225495262837,
+                "brightness_s2": -0.033086773550232706,
+                "gamma_s2": -0.009503883173438643,
+                "contrast_s2": -0.009060209247822026,
+                "lowfreq_warp_s2": 0.012397400623353927,
+                "blur_s2": 0.023784125244727616,
+                "noise_s2": 0.0034403251184785266,
+                "jpeg_s2": -0.019209326367331525,
+                "defocus_s2": 0.030660385065738538
+              },
+              "severity2_mean": -7.224453581577972e-05,
+              "severity2_worst_value": 0.0034403251184785266
+            },
+            "AP50:95": {
+              "conditions": {
+                "clean": -0.011447753827842466,
+                "brightness_s2": -0.02388854503133589,
+                "gamma_s2": -0.006587462952289902,
+                "contrast_s2": -0.008271536101607246,
+                "lowfreq_warp_s2": 0.004133887451970353,
+                "blur_s2": 0.02826023826830873,
+                "noise_s2": 0.014194205529701215,
+                "jpeg_s2": -0.0009154424305773956,
+                "defocus_s2": 0.02899165079248711
+              },
+              "severity2_mean": 0.004489624440832118,
+              "severity2_worst_value": 0.0042283038534031425
+            }
+          }
+        },
+        {
+          "arm": "soft-visible",
+          "training_seed": 13,
+          "run_id": "soft-visible-s13",
+          "weights": {
+            "path": "/root/bsfmix/runs/revision_v1_short/vis-s13/weights/best.pt",
+            "size_bytes": 6506218,
+            "sha256": "5bdef3df6d0b29e7b5c328a94cc44aa168b38594bc6dc99266a27829fce70233"
+          },
+          "arm_seed_declared_by": "weight_map",
+          "manifest_sha256": "850a826e4c783dd124ca3b4777d00b629edfc77fcfe943ae1f77cf2cc51078bd",
+          "software": {
+            "python": "3.12.13",
+            "opencv": "5.1.0",
+            "numpy": "2.4.4",
+            "torch": "2.12.1+cu130",
+            "torchvision": "0.27.1+cu130",
+            "ultralytics": "8.4.215",
+            "pycocotools": "2.0.11",
+            "pillow": "12.2.0"
+          },
+          "device": "cuda:0",
+          "metrics": {
+            "AP50": {
+              "conditions": {
+                "clean": 0.7529683268885209,
+                "brightness_s2": 0.46634587436576413,
+                "gamma_s2": 0.7013967140444459,
+                "contrast_s2": 0.6696206131476359,
+                "lowfreq_warp_s2": 0.604032147064546,
+                "blur_s2": 0.49390892364324407,
+                "noise_s2": 0.42037024996036215,
+                "jpeg_s2": 0.6733419246581919,
+                "defocus_s2": 0.4895149795741912
+              },
+              "severity2_mean": 0.5648164283072976,
+              "severity2_worst": {
+                "value": 0.42037024996036215,
+                "conditions": [
+                  "noise_s2"
+                ]
+              }
+            },
+            "AP50:95": {
+              "conditions": {
+                "clean": 0.4054905343478571,
+                "brightness_s2": 0.22800179803631374,
+                "gamma_s2": 0.35717849600708,
+                "contrast_s2": 0.3536316271661001,
+                "lowfreq_warp_s2": 0.30868518549800456,
+                "blur_s2": 0.24114024960347097,
+                "noise_s2": 0.21253847961038022,
+                "jpeg_s2": 0.3606633491556768,
+                "defocus_s2": 0.23731617688034864
+              },
+              "severity2_mean": 0.2873944202446719,
+              "severity2_worst": {
+                "value": 0.21253847961038022,
+                "conditions": [
+                  "noise_s2"
+                ]
+              }
+            }
+          },
+          "paired_delta_vs_reference": {
+            "AP50": {
+              "conditions": {
+                "clean": 0.0331526029192325,
+                "brightness_s2": 0.029694215040442118,
+                "gamma_s2": 0.03668260443574389,
+                "contrast_s2": -0.00448480593454903,
+                "lowfreq_warp_s2": 0.03274243290394607,
+                "blur_s2": 0.053509175907682616,
+                "noise_s2": -0.013443266225107164,
+                "jpeg_s2": 0.024097694549419568,
+                "defocus_s2": 0.0498356046809465
+              },
+              "severity2_mean": 0.02607920691981558,
+              "severity2_worst_value": -0.013443266225107164
+            },
+            "AP50:95": {
+              "conditions": {
+                "clean": 0.02012657740296836,
+                "brightness_s2": 0.01481113223287836,
+                "gamma_s2": 0.010223100532905982,
+                "contrast_s2": -0.0005949896689265155,
+                "lowfreq_warp_s2": 0.00744576511920253,
+                "blur_s2": 0.038457439661616744,
+                "noise_s2": -0.018658890626583297,
+                "jpeg_s2": 0.032283640402369196,
+                "defocus_s2": 0.036391309032094726
+              },
+              "severity2_mean": 0.01504481333569474,
+              "severity2_worst_value": 0.011613611762126302
+            }
+          }
+        }
+      ],
+      "aggregate": {
+        "AP50": {
+          "conditions": {
+            "clean": {
+              "n": 2,
+              "mean": 0.7506784925550183,
+              "sample_sd": 0.0032383147700268625
+            },
+            "brightness_s2": {
+              "n": 2,
+              "mean": 0.4667663382638245,
+              "sample_sd": 0.0005946257471252562
+            },
+            "gamma_s2": {
+              "n": 2,
+              "mean": 0.6999084544162459,
+              "sample_sd": 0.0021047169505326786
+            },
+            "contrast_s2": {
+              "n": 2,
+              "mean": 0.6764264466766109,
+              "sample_sd": 0.009624902079930006
+            },
+            "lowfreq_warp_s2": {
+              "n": 2,
+              "mean": 0.61505889986453,
+              "sample_sd": 0.015594183358672868
+            },
+            "blur_s2": {
+              "n": 2,
+              "mean": 0.49129000270580153,
+              "sample_sd": 0.003703713508514096
+            },
+            "noise_s2": {
+              "n": 2,
+              "mean": 0.432086435506588,
+              "sample_sd": 0.01656918849875224
+            },
+            "jpeg_s2": {
+              "n": 2,
+              "mean": 0.6703624556598022,
+              "sample_sd": 0.00421360546619288
+            },
+            "defocus_s2": {
+              "n": 2,
+              "mean": 0.48510716283458427,
+              "sample_sd": 0.006233594213607292
+            }
+          },
+          "severity2_mean": {
+            "n": 2,
+            "mean": 0.5671257744909983,
+            "sample_sd": 0.0032659086932041734
+          },
+          "severity2_worst_per_seed": {
+            "n": 2,
+            "mean": 0.432086435506588,
+            "sample_sd": 0.01656918849875224
+          },
+          "severity2_worst_single_corruption_by_mean": {
+            "value": 0.432086435506588,
+            "conditions": [
+              "noise_s2"
+            ]
+          },
+          "paired_delta_vs_reference": {
+            "conditions": {
+              "clean": {
+                "n": 2,
+                "mean": 0.004788188711984831,
+                "sample_sd": 0.04011333926065775
+              },
+              "brightness_s2": {
+                "n": 2,
+                "mean": -0.0016962792548952943,
+                "sample_sd": 0.04439286276206144
+              },
+              "gamma_s2": {
+                "n": 2,
+                "mean": 0.013589360631152625,
+                "sample_sd": 0.03265877858764142
+              },
+              "contrast_s2": {
+                "n": 2,
+                "mean": -0.006772507591185528,
+                "sample_sd": 0.0032352987094787333
+              },
+              "lowfreq_warp_s2": {
+                "n": 2,
+                "mean": 0.02256991676365,
+                "sample_sd": 0.014386110289065916
+              },
+              "blur_s2": {
+                "n": 2,
+                "mean": 0.038646650576205116,
+                "sample_sd": 0.02101878489488916
+              },
+              "noise_s2": {
+                "n": 2,
+                "mean": -0.005001470553314319,
+                "sample_sd": 0.011938501929831934
+              },
+              "jpeg_s2": {
+                "n": 2,
+                "mean": 0.0024441840910440216,
+                "sample_sd": 0.03062268816322235
+              },
+              "defocus_s2": {
+                "n": 2,
+                "mean": 0.04024799487334252,
+                "sample_sd": 0.01355892782065485
+              }
+            },
+            "severity2_mean": {
+              "n": 2,
+              "mean": 0.0130034811919999,
+              "sample_sd": 0.01849186866214774
+            },
+            "severity2_worst_value": {
+              "n": 2,
+              "mean": -0.005001470553314319,
+              "sample_sd": 0.011938501929831934
+            }
+          }
+        },
+        "AP50:95": {
+          "conditions": {
+            "clean": {
+              "n": 2,
+              "mean": 0.4104665108304725,
+              "sample_sd": 0.007037093427764247
+            },
+            "brightness_s2": {
+              "n": 2,
+              "mean": 0.22804095099137175,
+              "sample_sd": 5.5370640050035325e-05
+            },
+            "gamma_s2": {
+              "n": 2,
+              "mean": 0.362904972789172,
+              "sample_sd": 0.00809846112984912
+            },
+            "contrast_s2": {
+              "n": 2,
+              "mean": 0.36150636916582113,
+              "sample_sd": 0.011136566936194492
+            },
+            "lowfreq_warp_s2": {
+              "n": 2,
+              "mean": 0.3226798833008014,
+              "sample_sd": 0.01979149143402823
+            },
+            "blur_s2": {
+              "n": 2,
+              "mean": 0.24944674978805054,
+              "sample_sd": 0.011747165216887043
+            },
+            "noise_s2": {
+              "n": 2,
+              "mean": 0.2338553420515722,
+              "sample_sd": 0.03014659597157534
+            },
+            "jpeg_s2": {
+              "n": 2,
+              "mean": 0.36434938172277187,
+              "sample_sd": 0.005212837247734726
+            },
+            "defocus_s2": {
+              "n": 2,
+              "mean": 0.2450798138829312,
+              "sample_sd": 0.010979440742393844
+            }
+          },
+          "severity2_mean": {
+            "n": 2,
+            "mean": 0.29598293296156153,
+            "sample_sd": 0.012145991164839104
+          },
+          "severity2_worst_per_seed": {
+            "n": 2,
+            "mean": 0.220309291778405,
+            "sample_sd": 0.010989587958674513
+          },
+          "severity2_worst_single_corruption_by_mean": {
+            "value": 0.22804095099137175,
+            "conditions": [
+              "brightness_s2"
+            ]
+          },
+          "paired_delta_vs_reference": {
+            "conditions": {
+              "clean": {
+                "n": 2,
+                "mean": 0.004339411787562947,
+                "sample_sd": 0.022326423724736526
+              },
+              "brightness_s2": {
+                "n": 2,
+                "mean": -0.004538706399228765,
+                "sample_sd": 0.027364804223256753
+              },
+              "gamma_s2": {
+                "n": 2,
+                "mean": 0.00181781879030804,
+                "sample_sd": 0.011886863435948972
+              },
+              "contrast_s2": {
+                "n": 2,
+                "mean": -0.004433262885266881,
+                "sample_sd": 0.005428138038641945
+              },
+              "lowfreq_warp_s2": {
+                "n": 2,
+                "mean": 0.005789826285586441,
+                "sample_sd": 0.0023418511569601565
+              },
+              "blur_s2": {
+                "n": 2,
+                "mean": 0.033358838964962736,
+                "sample_sd": 0.007210510254333008
+              },
+              "noise_s2": {
+                "n": 2,
+                "mean": -0.002232342548441041,
+                "sample_sd": 0.02323064707508248
+              },
+              "jpeg_s2": {
+                "n": 2,
+                "mean": 0.0156840989858959,
+                "sample_sd": 0.023475296600350432
+              },
+              "defocus_s2": {
+                "n": 2,
+                "mean": 0.03269147991229092,
+                "sample_sd": 0.005232348519689455
+              }
+            },
+            "severity2_mean": {
+              "n": 2,
+              "mean": 0.00976721888826343,
+              "sample_sd": 0.0074636456442623
+            },
+            "severity2_worst_value": {
+              "n": 2,
+              "mean": 0.007920957807764722,
+              "sample_sd": 0.005222201303408786
+            }
+          }
+        }
+      }
+    },
+    "soft-matched": {
+      "per_seed": [
+        {
+          "arm": "soft-matched",
+          "training_seed": 0,
+          "run_id": "soft-matched-s0",
+          "weights": {
+            "path": "/root/bsfmix/runs/revision_v1_short/matched-s0/weights/best.pt",
+            "size_bytes": 6506218,
+            "sha256": "76c6fa9da9d6c94b63e0a6ca43463a35b864d0f9fa87ce73f1bc0cb0fcfbef00"
+          },
+          "arm_seed_declared_by": "weight_map",
+          "manifest_sha256": "52376bd4e18914e2401cf4cba14173a4c45c39a88eb9d22c6ad27a66c97209f4",
+          "software": {
+            "python": "3.12.13",
+            "opencv": "5.1.0",
+            "numpy": "2.4.4",
+            "torch": "2.12.1+cu130",
+            "torchvision": "0.27.1+cu130",
+            "ultralytics": "8.4.215",
+            "pycocotools": "2.0.11",
+            "pillow": "12.2.0"
+          },
+          "device": "cuda:0",
+          "metrics": {
+            "AP50": {
+              "conditions": {
+                "clean": 0.7719648837167786,
+                "brightness_s2": 0.5002735757121176,
+                "gamma_s2": 0.7079240779614847,
+                "contrast_s2": 0.6922924894534079,
+                "lowfreq_warp_s2": 0.6136882520411601,
+                "blur_s2": 0.4648869565236314,
+                "noise_s2": 0.44036229593433535,
+                "jpeg_s2": 0.686592313028744,
+                "defocus_s2": 0.4500389610292388
+              },
+              "severity2_mean": 0.5695073652105149,
+              "severity2_worst": {
+                "value": 0.44036229593433535,
+                "conditions": [
+                  "noise_s2"
+                ]
+              }
+            },
+            "AP50:95": {
+              "conditions": {
+                "clean": 0.4268902411409303,
+                "brightness_s2": 0.25196864897776566,
+                "gamma_s2": 0.3752189125235539,
+                "contrast_s2": 0.37765264726714937,
+                "lowfreq_warp_s2": 0.33254069365162786,
+                "blur_s2": 0.22949301170432138,
+                "noise_s2": 0.24097799896306296,
+                "jpeg_s2": 0.3689508567204443,
+                "defocus_s2": 0.22385180009302663
+              },
+              "severity2_mean": 0.300081821237619,
+              "severity2_worst": {
+                "value": 0.22385180009302663,
+                "conditions": [
+                  "defocus_s2"
+                ]
+              }
+            }
+          },
+          "paired_delta_vs_reference": {
+            "AP50": {
+              "conditions": {
+                "clean": 0.0,
+                "brightness_s2": 0.0,
+                "gamma_s2": 0.0,
+                "contrast_s2": 0.0,
+                "lowfreq_warp_s2": 0.0,
+                "blur_s2": 0.0,
+                "noise_s2": 0.0,
+                "jpeg_s2": 0.0,
+                "defocus_s2": 0.0
+              },
+              "severity2_mean": 0.0,
+              "severity2_worst_value": 0.0
+            },
+            "AP50:95": {
+              "conditions": {
+                "clean": 0.0,
+                "brightness_s2": 0.0,
+                "gamma_s2": 0.0,
+                "contrast_s2": 0.0,
+                "lowfreq_warp_s2": 0.0,
+                "blur_s2": 0.0,
+                "noise_s2": 0.0,
+                "jpeg_s2": 0.0,
+                "defocus_s2": 0.0
+              },
+              "severity2_mean": 0.0,
+              "severity2_worst_value": 0.0
+            }
+          }
+        },
+        {
+          "arm": "soft-matched",
+          "training_seed": 13,
+          "run_id": "soft-matched-s13",
+          "weights": {
+            "path": "/root/bsfmix/runs/revision_v1_short/matched-s13/weights/best.pt",
+            "size_bytes": 6506218,
+            "sha256": "a3b046d13ffaedf3fbcc348a2e0f921599588b18034094b417a9731e60dd5aa0"
+          },
+          "arm_seed_declared_by": "weight_map",
+          "manifest_sha256": "69a9de3c923ffc50308467d752140a0c53f70643140ba4a220bfbd2072177e71",
+          "software": {
+            "python": "3.12.13",
+            "opencv": "5.1.0",
+            "numpy": "2.4.4",
+            "torch": "2.12.1+cu130",
+            "torchvision": "0.27.1+cu130",
+            "ultralytics": "8.4.215",
+            "pycocotools": "2.0.11",
+            "pillow": "12.2.0"
+          },
+          "device": "cuda:0",
+          "metrics": {
+            "AP50": {
+              "conditions": {
+                "clean": 0.7198157239692884,
+                "brightness_s2": 0.436651659325322,
+                "gamma_s2": 0.664714109608702,
+                "contrast_s2": 0.6741054190821849,
+                "lowfreq_warp_s2": 0.5712897141605999,
+                "blur_s2": 0.44039974773556145,
+                "noise_s2": 0.4338135161854693,
+                "jpeg_s2": 0.6492442301087723,
+                "defocus_s2": 0.4396793748932447
+              },
+              "severity2_mean": 0.538737221387482,
+              "severity2_worst": {
+                "value": 0.4338135161854693,
+                "conditions": [
+                  "noise_s2"
+                ]
+              }
+            },
+            "AP50:95": {
+              "conditions": {
+                "clean": 0.38536395694488873,
+                "brightness_s2": 0.21319066580343538,
+                "gamma_s2": 0.34695539547417403,
+                "contrast_s2": 0.3542266168350266,
+                "lowfreq_warp_s2": 0.301239420378802,
+                "blur_s2": 0.20268280994185423,
+                "noise_s2": 0.23119737023696352,
+                "jpeg_s2": 0.32837970875330763,
+                "defocus_s2": 0.20092486784825392
+              },
+              "severity2_mean": 0.27234960690897714,
+              "severity2_worst": {
+                "value": 0.20092486784825392,
+                "conditions": [
+                  "defocus_s2"
+                ]
+              }
+            }
+          },
+          "paired_delta_vs_reference": {
+            "AP50": {
+              "conditions": {
+                "clean": 0.0,
+                "brightness_s2": 0.0,
+                "gamma_s2": 0.0,
+                "contrast_s2": 0.0,
+                "lowfreq_warp_s2": 0.0,
+                "blur_s2": 0.0,
+                "noise_s2": 0.0,
+                "jpeg_s2": 0.0,
+                "defocus_s2": 0.0
+              },
+              "severity2_mean": 0.0,
+              "severity2_worst_value": 0.0
+            },
+            "AP50:95": {
+              "conditions": {
+                "clean": 0.0,
+                "brightness_s2": 0.0,
+                "gamma_s2": 0.0,
+                "contrast_s2": 0.0,
+                "lowfreq_warp_s2": 0.0,
+                "blur_s2": 0.0,
+                "noise_s2": 0.0,
+                "jpeg_s2": 0.0,
+                "defocus_s2": 0.0
+              },
+              "severity2_mean": 0.0,
+              "severity2_worst_value": 0.0
+            }
+          }
+        }
+      ],
+      "aggregate": {
+        "AP50": {
+          "conditions": {
+            "clean": {
+              "n": 2,
+              "mean": 0.7458903038430336,
+              "sample_sd": 0.03687502449063089
+            },
+            "brightness_s2": {
+              "n": 2,
+              "mean": 0.4684626175187198,
+              "sample_sd": 0.0449874885091867
+            },
+            "gamma_s2": {
+              "n": 2,
+              "mean": 0.6863190937850934,
+              "sample_sd": 0.030554061637108745
+            },
+            "contrast_s2": {
+              "n": 2,
+              "mean": 0.6831989542677964,
+              "sample_sd": 0.01286020078940874
+            },
+            "lowfreq_warp_s2": {
+              "n": 2,
+              "mean": 0.5924889831008799,
+              "sample_sd": 0.029980293647738784
+            },
+            "blur_s2": {
+              "n": 2,
+              "mean": 0.4526433521295964,
+              "sample_sd": 0.017315071386375065
+            },
+            "noise_s2": {
+              "n": 2,
+              "mean": 0.43708790605990233,
+              "sample_sd": 0.004630686568920305
+            },
+            "jpeg_s2": {
+              "n": 2,
+              "mean": 0.6679182715687582,
+              "sample_sd": 0.026409082697029473
+            },
+            "defocus_s2": {
+              "n": 2,
+              "mean": 0.44485916796124175,
+              "sample_sd": 0.007325333607047558
+            }
+          },
+          "severity2_mean": {
+            "n": 2,
+            "mean": 0.5541222932989984,
+            "sample_sd": 0.021757777355351917
+          },
+          "severity2_worst_per_seed": {
+            "n": 2,
+            "mean": 0.43708790605990233,
+            "sample_sd": 0.004630686568920305
+          },
+          "severity2_worst_single_corruption_by_mean": {
+            "value": 0.43708790605990233,
+            "conditions": [
+              "noise_s2"
+            ]
+          },
+          "paired_delta_vs_reference": {
+            "conditions": {
+              "clean": {
+                "n": 2,
+                "mean": 0.0,
+                "sample_sd": 0.0
+              },
+              "brightness_s2": {
+                "n": 2,
+                "mean": 0.0,
+                "sample_sd": 0.0
+              },
+              "gamma_s2": {
+                "n": 2,
+                "mean": 0.0,
+                "sample_sd": 0.0
+              },
+              "contrast_s2": {
+                "n": 2,
+                "mean": 0.0,
+                "sample_sd": 0.0
+              },
+              "lowfreq_warp_s2": {
+                "n": 2,
+                "mean": 0.0,
+                "sample_sd": 0.0
+              },
+              "blur_s2": {
+                "n": 2,
+                "mean": 0.0,
+                "sample_sd": 0.0
+              },
+              "noise_s2": {
+                "n": 2,
+                "mean": 0.0,
+                "sample_sd": 0.0
+              },
+              "jpeg_s2": {
+                "n": 2,
+                "mean": 0.0,
+                "sample_sd": 0.0
+              },
+              "defocus_s2": {
+                "n": 2,
+                "mean": 0.0,
+                "sample_sd": 0.0
+              }
+            },
+            "severity2_mean": {
+              "n": 2,
+              "mean": 0.0,
+              "sample_sd": 0.0
+            },
+            "severity2_worst_value": {
+              "n": 2,
+              "mean": 0.0,
+              "sample_sd": 0.0
+            }
+          }
+        },
+        "AP50:95": {
+          "conditions": {
+            "clean": {
+              "n": 2,
+              "mean": 0.40612709904290956,
+              "sample_sd": 0.02936351715250077
+            },
+            "brightness_s2": {
+              "n": 2,
+              "mean": 0.23257965739060052,
+              "sample_sd": 0.02742017486330679
+            },
+            "gamma_s2": {
+              "n": 2,
+              "mean": 0.36108715399886393,
+              "sample_sd": 0.01998532456579809
+            },
+            "contrast_s2": {
+              "n": 2,
+              "mean": 0.365939632051088,
+              "sample_sd": 0.016564704974836437
+            },
+            "lowfreq_warp_s2": {
+              "n": 2,
+              "mean": 0.31689005701521494,
+              "sample_sd": 0.022133342590988387
+            },
+            "blur_s2": {
+              "n": 2,
+              "mean": 0.21608791082308781,
+              "sample_sd": 0.01895767547122005
+            },
+            "noise_s2": {
+              "n": 2,
+              "mean": 0.23608768460001323,
+              "sample_sd": 0.006915948896492861
+            },
+            "jpeg_s2": {
+              "n": 2,
+              "mean": 0.34866528273687597,
+              "sample_sd": 0.02868813384808516
+            },
+            "defocus_s2": {
+              "n": 2,
+              "mean": 0.21238833397064028,
+              "sample_sd": 0.0162117892620833
+            }
+          },
+          "severity2_mean": {
+            "n": 2,
+            "mean": 0.28621571407329804,
+            "sample_sd": 0.019609636809101404
+          },
+          "severity2_worst_per_seed": {
+            "n": 2,
+            "mean": 0.21238833397064028,
+            "sample_sd": 0.0162117892620833
+          },
+          "severity2_worst_single_corruption_by_mean": {
+            "value": 0.21238833397064028,
+            "conditions": [
+              "defocus_s2"
+            ]
+          },
+          "paired_delta_vs_reference": {
+            "conditions": {
+              "clean": {
+                "n": 2,
+                "mean": 0.0,
+                "sample_sd": 0.0
+              },
+              "brightness_s2": {
+                "n": 2,
+                "mean": 0.0,
+                "sample_sd": 0.0
+              },
+              "gamma_s2": {
+                "n": 2,
+                "mean": 0.0,
+                "sample_sd": 0.0
+              },
+              "contrast_s2": {
+                "n": 2,
+                "mean": 0.0,
+                "sample_sd": 0.0
+              },
+              "lowfreq_warp_s2": {
+                "n": 2,
+                "mean": 0.0,
+                "sample_sd": 0.0
+              },
+              "blur_s2": {
+                "n": 2,
+                "mean": 0.0,
+                "sample_sd": 0.0
+              },
+              "noise_s2": {
+                "n": 2,
+                "mean": 0.0,
+                "sample_sd": 0.0
+              },
+              "jpeg_s2": {
+                "n": 2,
+                "mean": 0.0,
+                "sample_sd": 0.0
+              },
+              "defocus_s2": {
+                "n": 2,
+                "mean": 0.0,
+                "sample_sd": 0.0
+              }
+            },
+            "severity2_mean": {
+              "n": 2,
+              "mean": 0.0,
+              "sample_sd": 0.0
+            },
+            "severity2_worst_value": {
+              "n": 2,
+              "mean": 0.0,
+              "sample_sd": 0.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "notes": [
+    "AP is on the 0-1 scale. Severity-2 mean weights the eight corruptions equally and excludes clean.",
+    "Paired deltas are arm minus reference at the same training seed; worst-value delta subtracts the two minima, which may be different corruptions.",
+    "Independent training seeds, not images or corruptions, are the units of replication. Sample SD uses n-1; null means fewer than two seeds.",
+    "Small seed counts give noisy descriptive means and SDs on one fixed split. No significance, confidence intervals or generalization claims.",
+    "Checks recorded weight identities and declarations, not checkpoint contents or training history. AP is read, not recomputed.",
+    "Evaluator code and scoring configuration are matched; software versions and devices are recorded per run but are not required to match."
+  ]
+}

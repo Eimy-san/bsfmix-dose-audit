@@ -1,0 +1,8 @@
+{
+ "device": "mps",
+ "ms_per_image": {
+  "source": 66.06,
+  "sd_bn": 97.74,
+  "sd_tent": 232.99
+ }
+}

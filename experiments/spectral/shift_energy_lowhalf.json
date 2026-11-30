@@ -1,0 +1,42 @@
+{
+ "brightness": {
+  "low_half_frac": 0.8849787409865716,
+  "high_half_frac": 0.11502125901342833,
+  "kind": "style"
+ },
+ "gamma": {
+  "low_half_frac": 0.8651368543931932,
+  "high_half_frac": 0.13486314560680673,
+  "kind": "style"
+ },
+ "contrast": {
+  "low_half_frac": 0.8219262592594462,
+  "high_half_frac": 0.17807374074055393,
+  "kind": "style"
+ },
+ "lowfreq_warp": {
+  "low_half_frac": 0.8599458972897622,
+  "high_half_frac": 0.14005410271023783,
+  "kind": "style"
+ },
+ "blur": {
+  "low_half_frac": 0.7346283159380377,
+  "high_half_frac": 0.26537168406196243,
+  "kind": "detail"
+ },
+ "noise": {
+  "low_half_frac": 0.5997154250028808,
+  "high_half_frac": 0.400284574997119,
+  "kind": "detail"
+ },
+ "jpeg": {
+  "low_half_frac": 0.5612997933449522,
+  "high_half_frac": 0.43870020665504794,
+  "kind": "detail"
+ },
+ "defocus": {
+  "low_half_frac": 0.7412238315566669,
+  "high_half_frac": 0.2587761684433329,
+  "kind": "detail"
+ }
+}

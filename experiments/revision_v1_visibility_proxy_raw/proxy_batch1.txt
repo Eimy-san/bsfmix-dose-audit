@@ -1,0 +1,8 @@
+case-01ce8dca38b4d8f63f3b855c|A:yes;blur:yes;new:0|B:yes;blur:yes;new:0
+case-04be7c56f9a38796218fcbd1|A:yes;blur:no;new:0|B:yes;blur:no;new:0
+case-07d524ebab8b24b4c46323c3|A:no;blur:no;new:0|B:no;blur:no;new:0
+case-0a71223b793537294bbb9bb9|A:yes;blur:no;new:0|B:yes;blur:no;new:0
+case-0d9dcb1497a160aec4eb942d|A:yes;blur:no;new:0|B:yes;blur:no;new:0
+case-12369a9d6b57f428f1f938e0|A:yes;blur:yes;new:0|B:yes;blur:yes;new:0
+case-15ff52de9d6dc8dd42093c1c|A:yes;blur:no;new:0|B:yes;blur:no;new:0
+case-1d19a3d33bd8581194d99b17|A:no;blur:no;new:0|B:no;blur:no;new:0

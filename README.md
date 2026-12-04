@@ -1,6 +1,6 @@
-# Dose-Matched Auditing of Frequency-Amplitude Mixing for Robust Steel Surface Defect Detection
+# Auditing Dose Matching in Frequency and Amplitude Mixing for Robust Steel Surface Defect Detection
 
-Code, protocol and audit artifacts for the paper *"Dose-Matched Auditing of Frequency-Amplitude Mixing for Robust Steel Surface Defect Detection"* (Discover Computing, Springer Nature).
+Code, protocol and audit artifacts for the paper *"Auditing Dose Matching in Frequency and Amplitude Mixing for Robust Steel Surface Defect Detection"* (Discover Computing, Springer Nature).
 
 ## Overview
 

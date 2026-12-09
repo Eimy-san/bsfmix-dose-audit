@@ -44,12 +44,14 @@ calibration are auditable from logged per-attempt doses.
 
 ## Data
 
-The NEU-DET steel surface defect dataset is publicly available for direct
-download at https://doi.org/10.5281/zenodo.21867307 (open-access deposit of
-the original Northeastern University release; images byte-identical to the
-distribution used here, verified by SHA-256). See the paper's Data
-availability statement for the staging/manifest details
-(train 1295 / val 143 / test 360 images, SHA-256 manifest).
+The NEU-DET steel surface defect dataset is publicly available through the
+Kaggle dataset repository at
+https://www.kaggle.com/datasets/kaustubhdikshit/neu-surface-defect-database
+(archive downloadable directly via the Kaggle API endpoint; the 1,800
+images verified byte-identical to the distribution used here by SHA-256).
+An archival mirror is available at https://doi.org/10.5281/zenodo.21867307.
+See the paper's Data availability statement for the staging/manifest
+details (train 1295 / val 143 / test 360 images, SHA-256 manifest).
 
 ## License
 
